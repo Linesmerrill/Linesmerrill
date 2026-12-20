@@ -49,9 +49,9 @@
   <rect x="50.77" y="160.31" width="12.98" height="12.98" rx="2" fill="#161b22"/>
   <rect x="66.15" y="68.00" width="12.98" height="12.98" rx="2" fill="#161b22"/>
   <rect x="66.15" y="83.38" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
-  <rect x="66.15" y="98.77" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
+  <rect x="66.15" y="98.77" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="66.15" y="114.15" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
-  <rect x="66.15" y="129.54" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
+  <rect x="66.15" y="129.54" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="66.15" y="144.92" width="12.98" height="12.98" rx="2" fill="#6a5fd0"/>
   <rect x="66.15" y="160.31" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="81.54" y="68.00" width="12.98" height="12.98" rx="2" fill="#161b22"/>
@@ -69,7 +69,7 @@
   <rect x="96.92" y="144.92" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="96.92" y="160.31" width="12.98" height="12.98" rx="2" fill="#6a5fd0"/>
   <rect x="112.31" y="68.00" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
-  <rect x="112.31" y="83.38" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
+  <rect x="112.31" y="83.38" width="12.98" height="12.98" rx="2" fill="#6a5fd0"/>
   <rect x="112.31" y="98.77" width="12.98" height="12.98" rx="2" fill="#6a5fd0"/>
   <rect x="112.31" y="114.15" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
   <rect x="112.31" y="129.54" width="12.98" height="12.98" rx="2" fill="#161b22"/>
@@ -83,14 +83,14 @@
   <rect x="127.69" y="144.92" width="12.98" height="12.98" rx="2" fill="#6a5fd0"/>
   <rect x="127.69" y="160.31" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
   <rect x="143.08" y="68.00" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
-  <rect x="143.08" y="83.38" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
+  <rect x="143.08" y="83.38" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="143.08" y="98.77" width="12.98" height="12.98" rx="2" fill="#6a5fd0"/>
   <rect x="143.08" y="114.15" width="12.98" height="12.98" rx="2" fill="#6a5fd0"/>
   <rect x="143.08" y="129.54" width="12.98" height="12.98" rx="2" fill="#9d95f5"/>
   <rect x="143.08" y="144.92" width="12.98" height="12.98" rx="2" fill="#9d95f5"/>
   <rect x="143.08" y="160.31" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="158.46" y="68.00" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
-  <rect x="158.46" y="83.38" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
+  <rect x="158.46" y="83.38" width="12.98" height="12.98" rx="2" fill="#6a5fd0"/>
   <rect x="158.46" y="98.77" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="158.46" y="114.15" width="12.98" height="12.98" rx="2" fill="#6a5fd0"/>
   <rect x="158.46" y="129.54" width="12.98" height="12.98" rx="2" fill="#9d95f5"/>
@@ -128,13 +128,13 @@
   <rect x="235.38" y="83.38" width="12.98" height="12.98" rx="2" fill="#9d95f5"/>
   <rect x="235.38" y="98.77" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="235.38" y="114.15" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
-  <rect x="235.38" y="129.54" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
+  <rect x="235.38" y="129.54" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="235.38" y="144.92" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
-  <rect x="235.38" y="160.31" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
+  <rect x="235.38" y="160.31" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="250.77" y="68.00" width="12.98" height="12.98" rx="2" fill="#161b22"/>
   <rect x="250.77" y="83.38" width="12.98" height="12.98" rx="2" fill="#6a5fd0"/>
   <rect x="250.77" y="98.77" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
-  <rect x="250.77" y="114.15" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
+  <rect x="250.77" y="114.15" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="250.77" y="129.54" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
   <rect x="250.77" y="144.92" width="12.98" height="12.98" rx="2" fill="#6a5fd0"/>
   <rect x="250.77" y="160.31" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
@@ -148,7 +148,7 @@
   <rect x="281.54" y="68.00" width="12.98" height="12.98" rx="2" fill="#161b22"/>
   <rect x="281.54" y="83.38" width="12.98" height="12.98" rx="2" fill="#6a5fd0"/>
   <rect x="281.54" y="98.77" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
-  <rect x="281.54" y="114.15" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
+  <rect x="281.54" y="114.15" width="12.98" height="12.98" rx="2" fill="#6a5fd0"/>
   <rect x="281.54" y="129.54" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="281.54" y="144.92" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="281.54" y="160.31" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
@@ -178,7 +178,7 @@
   <rect x="343.08" y="98.77" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="343.08" y="114.15" width="12.98" height="12.98" rx="2" fill="#9d95f5"/>
   <rect x="343.08" y="129.54" width="12.98" height="12.98" rx="2" fill="#6a5fd0"/>
-  <rect x="343.08" y="144.92" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
+  <rect x="343.08" y="144.92" width="12.98" height="12.98" rx="2" fill="#6a5fd0"/>
   <rect x="343.08" y="160.31" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
   <rect x="358.46" y="68.00" width="12.98" height="12.98" rx="2" fill="#161b22"/>
   <rect x="358.46" y="83.38" width="12.98" height="12.98" rx="2" fill="#6a5fd0"/>
@@ -228,7 +228,7 @@
   <rect x="450.77" y="114.15" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="450.77" y="129.54" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
   <rect x="450.77" y="144.92" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
-  <rect x="450.77" y="160.31" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
+  <rect x="450.77" y="160.31" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="466.15" y="68.00" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
   <rect x="466.15" y="83.38" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
   <rect x="466.15" y="98.77" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
@@ -296,7 +296,7 @@
   <rect x="604.62" y="83.38" width="12.98" height="12.98" rx="2" fill="#9d95f5"/>
   <rect x="604.62" y="98.77" width="12.98" height="12.98" rx="2" fill="#9d95f5"/>
   <rect x="604.62" y="114.15" width="12.98" height="12.98" rx="2" fill="#9d95f5"/>
-  <rect x="604.62" y="129.54" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
+  <rect x="604.62" y="129.54" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="604.62" y="144.92" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
   <rect x="604.62" y="160.31" width="12.98" height="12.98" rx="2" fill="#161b22"/>
   <rect x="620.00" y="68.00" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
@@ -358,7 +358,7 @@
   <rect x="743.08" y="68.00" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="743.08" y="83.38" width="12.98" height="12.98" rx="2" fill="#6a5fd0"/>
   <rect x="743.08" y="98.77" width="12.98" height="12.98" rx="2" fill="#9d95f5"/>
-  <rect x="743.08" y="114.15" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
+  <rect x="743.08" y="114.15" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="743.08" y="129.54" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="743.08" y="144.92" width="12.98" height="12.98" rx="2" fill="#453f9e"/>
   <rect x="743.08" y="160.31" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
@@ -391,7 +391,7 @@
   <rect x="804.62" y="144.92" width="12.98" height="12.98" rx="2" fill="#2b2a63"/>
   <rect x="804.62" y="160.31" width="12.98" height="12.98" rx="2" fill="#161b22"/>
   <text x="20" y="196" class="lab">Past 12 months &#183; peak 573 in a day</text>
-  <text x="20" y="233" class="val">0</text><text x="20" y="249" class="lab">Current streak</text>
+  <text x="20" y="233" class="val">1</text><text x="20" y="249" class="lab">Current streak</text>
   <text x="220" y="233" class="val">96</text><text x="220" y="249" class="lab">Longest streak</text>
   <text x="420" y="233" class="val">1,067</text><text x="420" y="249" class="lab">Best day, all time</text>
   <text x="620" y="233" class="val">18</text><text x="620" y="249" class="lab">Repositories contributed to</text>
